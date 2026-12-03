@@ -1,0 +1,1179 @@
+{
+ "summary": {
+  "bundles": 78,
+  "pass": 78,
+  "fail": 0,
+  "fail_with_published_explanation": 0,
+  "mode": "quick",
+  "verifier_reexecuted": 49,
+  "verifier_skipped_quick": 29,
+  "verifier_needs_manual_args": 0,
+  "merkle_root_matches_seal": 78,
+  "files_hashed": 942,
+  "wall_seconds": 5.7,
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ada-adaptive-conformal-2026-11-29",
+   "omega_seal": "OMEGA-000000820",
+   "merkle_root_matches_seal": true,
+   "manifest": "ADA_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_ada_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.03
+  },
+  {
+   "bundle": "adv-falsify-1-campaign-audit-2026-12-01",
+   "omega_seal": "OMEGA-000001569",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_adv_falsify_1_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "19/19 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.14
+  },
+  {
+   "bundle": "b1r-second-order-replication-2026-11-30",
+   "omega_seal": "OMEGA-000001015",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 6,
+   "hash_mismatch": [],
+   "verifier": "verify_b1r_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "B1R OK \u00b7 INFORMATIVE_NULL \u00b7 n=16 \u00b7 effect +0.001555 \u00b7 MDE 0.016734 \u00b7 P1-X2 +0.005084"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.36
+  },
+  {
+   "bundle": "b1r2-independent-replication-2026-11-30",
+   "omega_seal": "OMEGA-000001018",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 6,
+   "hash_mismatch": [],
+   "verifier": "verify_b1r2_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "B1R2 OK \u00b7 INFORMATIVE_NULL \u00b7 n=16 \u00b7 effect +0.005028 \u00b7 MDE 0.014380 \u00b7 P1-X2 -0.007904"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.32
+  },
+  {
+   "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+   "omega_seal": "OMEGA-000001065",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_bar1_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "bid-block-identifiability-2026-11-30",
+   "omega_seal": "OMEGA-000001071",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_bid_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.33
+  },
+  {
+   "bundle": "blc-blocked-redecision-2026-11-30",
+   "omega_seal": "OMEGA-000001055",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_blc_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "blv-blocked-variance-2026-11-30",
+   "omega_seal": "OMEGA-000001064",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_blv_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.02
+  },
+  {
+   "bundle": "cba-confirmation-allocation-2026-11-28",
+   "omega_seal": "OMEGA-000000813",
+   "merkle_root_matches_seal": true,
+   "manifest": "CBA_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_cba_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "ceil1-nonrecursive-control-ceiling-2026-12-01",
+   "omega_seal": "OMEGA-000001604",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 4,
+   "hash_mismatch": [],
+   "verifier": "verify_ceil1_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "cev-evaluator-quorum-2026-11-29",
+   "omega_seal": "OMEGA-000000845",
+   "merkle_root_matches_seal": true,
+   "manifest": "CEV_MANIFEST.json",
+   "files_hashed": 11,
+   "hash_mismatch": [],
+   "verifier": "verify_cev_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.02
+  },
+  {
+   "bundle": "cfi-conformal-forecast-2026-11-29",
+   "omega_seal": "OMEGA-000000818",
+   "merkle_root_matches_seal": true,
+   "manifest": "CFI_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_cfi_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "OK: CFI verified \u2014 2 salts, 320 arm-world rows re-derived, 241 memory entries checked"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 2.4
+  },
+  {
+   "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+   "omega_seal": "OMEGA-000001056",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 10,
+   "hash_mismatch": [],
+   "verifier": "verify_csp_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.27
+  },
+  {
+   "bundle": "csp2-protocol-replication-2026-11-30",
+   "omega_seal": "OMEGA-000001063",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_csp2_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.26
+  },
+  {
+   "bundle": "csp3-sesoi-boundary-2026-11-30",
+   "omega_seal": "OMEGA-000001072",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 11,
+   "hash_mismatch": [],
+   "verifier": "verify_csp3_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.31
+  },
+  {
+   "bundle": "ctd-confirm-to-decide-2026-11-30",
+   "omega_seal": "OMEGA-000001035",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_ctd_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.39
+  },
+  {
+   "bundle": "depth-evaluation-hierarchy-2026-11-30",
+   "omega_seal": "OMEGA-000001351",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_depth_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.0
+  },
+  {
+   "bundle": "depth100-coverage-2026-12-01",
+   "omega_seal": "OMEGA-000001340",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_depth100_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.14
+  },
+  {
+   "bundle": "dg7-decision-grade-2026-11-30",
+   "omega_seal": "OMEGA-000001029",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_dg7_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.67
+  },
+  {
+   "bundle": "dsd-depth-scaling-2026-12-01",
+   "omega_seal": "OMEGA-000001344",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 4,
+   "hash_mismatch": [],
+   "verifier": "verify_dsd_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.0
+  },
+  {
+   "bundle": "dst-distinct-complete-2026-11-28",
+   "omega_seal": "OMEGA-000000827",
+   "merkle_root_matches_seal": true,
+   "manifest": "DST_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_dst_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+   "omega_seal": "OMEGA-000000803",
+   "merkle_root_matches_seal": true,
+   "manifest": "CFS_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_cfs_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+   "omega_seal": "OMEGA-000000801",
+   "merkle_root_matches_seal": true,
+   "manifest": "EBL_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_ebl_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.03
+  },
+  {
+   "bundle": "e465-tse-test-set-escrow-2026-11-28",
+   "omega_seal": "OMEGA-000000804",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 17,
+   "hash_mismatch": [],
+   "verifier": "verify_tse_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.02
+  },
+  {
+   "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "omega_seal": "OMEGA-000000811",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_nfc_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "e466-prc-experiment-contract-2026-11-28",
+   "omega_seal": "OMEGA-000000805",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_prc_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.66
+  },
+  {
+   "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+   "omega_seal": "OMEGA-000000809",
+   "merkle_root_matches_seal": true,
+   "manifest": "ESR_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "verifier": "verify_esr_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.05
+  },
+  {
+   "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+   "omega_seal": "OMEGA-000000810",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_rpl_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+   "omega_seal": "OMEGA-000000812",
+   "merkle_root_matches_seal": true,
+   "manifest": "EVS_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_evs_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.99
+  },
+  {
+   "bundle": "e469-ebq-experiment-queue-2026-11-28",
+   "omega_seal": "OMEGA-000000817",
+   "merkle_root_matches_seal": true,
+   "manifest": "EBQ_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_ebq_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.16
+  },
+  {
+   "bundle": "evd-evaluation-cache-2026-11-28",
+   "omega_seal": "OMEGA-000000807",
+   "merkle_root_matches_seal": true,
+   "manifest": "EVD_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_evd_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "exs-experiment-set-2026-11-28",
+   "omega_seal": "OMEGA-000000814",
+   "merkle_root_matches_seal": true,
+   "manifest": "EXS_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_exs_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.21
+  },
+  {
+   "bundle": "fdc-forecast-docket-2026-11-29",
+   "omega_seal": "OMEGA-000000837",
+   "merkle_root_matches_seal": true,
+   "manifest": "FDC_MANIFEST.json",
+   "files_hashed": 108,
+   "hash_mismatch": [],
+   "verifier": "verify_fdc_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.05
+  },
+  {
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "omega_seal": "OMEGA-000001260",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 11,
+   "hash_mismatch": [],
+   "verifier": "verify_frd_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.28
+  },
+  {
+   "bundle": "gbd-global-registry-2026-11-28",
+   "omega_seal": "OMEGA-000000835",
+   "merkle_root_matches_seal": true,
+   "manifest": "GBD_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_gbd_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.05
+  },
+  {
+   "bundle": "imb-input-manifest-2026-11-29",
+   "omega_seal": "OMEGA-000000831",
+   "merkle_root_matches_seal": true,
+   "manifest": "IMB_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_imb_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "man-trial-manifest-2026-11-29",
+   "omega_seal": "OMEGA-000000823",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_man_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "pcg-proxy-constraint-2026-11-28",
+   "omega_seal": "OMEGA-000000830",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_pcg_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.02
+  },
+  {
+   "bundle": "pps-poisoned-pilot-2026-11-30",
+   "omega_seal": "OMEGA-000001253",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 11,
+   "hash_mismatch": [],
+   "verifier": "verify_pps_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.5
+  },
+  {
+   "bundle": "pri-priority-anchor-2026-11-29",
+   "omega_seal": "OMEGA-000000841",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "verifier": "verify_pri_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "219/219 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.25
+  },
+  {
+   "bundle": "prm-provenance-market-2026-11-28",
+   "omega_seal": "OMEGA-000000824",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_prm_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.03
+  },
+  {
+   "bundle": "qrg-quorum-registry-2026-11-28",
+   "omega_seal": "OMEGA-000000847",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_qrg_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.01
+  },
+  {
+   "bundle": "rbc-robust-conformal-2026-11-29",
+   "omega_seal": "OMEGA-000000829",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "verifier": "verify_rbc_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "OK: RBC verified \u2014 2 salts, 256 arm-world rows re-derived, 241 memory entries checked"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.79
+  },
+  {
+   "bundle": "rcp-run-passport-2026-11-28",
+   "omega_seal": "OMEGA-000000833",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_rcp_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.03
+  },
+  {
+   "bundle": "reg-denominator-2026-11-28",
+   "omega_seal": "OMEGA-000000816",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 17,
+   "hash_mismatch": [],
+   "verifier": "verify_reg_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.04
+  },
+  {
+   "bundle": "rfl-retrieval-flood-2026-11-28",
+   "omega_seal": "OMEGA-000000821",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_rfl_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "623/623 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.77
+  },
+  {
+   "bundle": "rhv-review-value-2026-11-29",
+   "omega_seal": "OMEGA-000000853",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_rhv_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "521/521 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 2.27
+  },
+  {
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "omega_seal": "OMEGA-000000995",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 9,
+   "hash_mismatch": [],
+   "verifier": "verify_rsd_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.8
+  },
+  {
+   "bundle": "sap-standing-approval-2026-11-29",
+   "omega_seal": "OMEGA-000000849",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "verifier": "verify_sap_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "333/333 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.77
+  },
+  {
+   "bundle": "sel1-selection-resolution-2026-11-29",
+   "omega_seal": "OMEGA-000000901",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sel1_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "sel2-replication-2026-11-29",
+   "omega_seal": "OMEGA-000000908",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sel2_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "sia-1-adaptive-allocation-2026-11-30",
+   "omega_seal": "OMEGA-000001001",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.53
+  },
+  {
+   "bundle": "sia-cr-certify-retire-2026-11-30",
+   "omega_seal": "OMEGA-000001251",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia_cr_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.57
+  },
+  {
+   "bundle": "sia10c-segmented-factor-2026-11-30",
+   "omega_seal": "OMEGA-000001070",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia10c_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.64
+  },
+  {
+   "bundle": "sia11r-real-cladder-2026-11-30",
+   "omega_seal": "OMEGA-000001077",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia11r_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.26
+  },
+  {
+   "bundle": "sia12m-pilot-audit-2026-11-30",
+   "omega_seal": "OMEGA-000001183",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_sia12m_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "sia13r-cv-shrinkage-2026-11-30",
+   "omega_seal": "OMEGA-000001248",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia13r_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.24
+  },
+  {
+   "bundle": "sia17s-streaming-discovery-2026-11-30",
+   "omega_seal": "OMEGA-000001249",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia17s_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+   "omega_seal": "OMEGA-000001250",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia18c_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.37
+  },
+  {
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "omega_seal": "OMEGA-000001255",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia19v_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.87
+  },
+  {
+   "bundle": "sia2-sparse-discovery-2026-11-30",
+   "omega_seal": "OMEGA-000001004",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_sia2_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.52
+  },
+  {
+   "bundle": "sia20m-guard-audit-2026-11-30",
+   "omega_seal": "OMEGA-000001261",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 10,
+   "hash_mismatch": [],
+   "verifier": "verify_sia20m_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.3
+  },
+  {
+   "bundle": "sia21a-alias-gate-2026-11-30",
+   "omega_seal": "OMEGA-000001312",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 9,
+   "hash_mismatch": [],
+   "verifier": "verify_sia21a_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.27
+  },
+  {
+   "bundle": "sia3-discovery-cost-2026-11-30",
+   "omega_seal": "OMEGA-000001009",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_sia3_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.7
+  },
+  {
+   "bundle": "sia4-regime-transfer-2026-11-30",
+   "omega_seal": "OMEGA-000001016",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "verifier": "verify_sia4_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.35
+  },
+  {
+   "bundle": "sia5-adaptive-discovery-2026-11-30",
+   "omega_seal": "OMEGA-000001025",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia5_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.91
+  },
+  {
+   "bundle": "sia6-heterogeneous-loading-2026-11-30",
+   "omega_seal": "OMEGA-000001026",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia6_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.21
+  },
+  {
+   "bundle": "sia7-covariate-meta-2026-11-30",
+   "omega_seal": "OMEGA-000001028",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia7_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.05
+  },
+  {
+   "bundle": "sia7c-contrast-shock-2026-11-30",
+   "omega_seal": "OMEGA-000001032",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 9,
+   "hash_mismatch": [],
+   "verifier": "verify_sia7c_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.33
+  },
+  {
+   "bundle": "sia7f-multifactor-2026-11-30",
+   "omega_seal": "OMEGA-000001030",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia7f_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.03
+  },
+  {
+   "bundle": "sia8c-sparse-contrast-2026-11-30",
+   "omega_seal": "OMEGA-000001037",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 9,
+   "hash_mismatch": [],
+   "verifier": "verify_sia8c_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.75
+  },
+  {
+   "bundle": "sia8f-stopped-multifactor-2026-11-30",
+   "omega_seal": "OMEGA-000001038",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 9,
+   "hash_mismatch": [],
+   "verifier": "verify_sia8f_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.18
+  },
+  {
+   "bundle": "sia9c-rotating-contrast-2026-11-30",
+   "omega_seal": "OMEGA-000001059",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "verifier": "verify_sia9c_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.0
+  },
+  {
+   "bundle": "sib-provenance-vote-2026-11-28",
+   "omega_seal": "OMEGA-000000808",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_sib_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.4
+  },
+  {
+   "bundle": "trb-tiebreak-capture-2026-11-28",
+   "omega_seal": "OMEGA-000000819",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_trb_offline.py",
+   "verifier_ok": "skipped (quick mode)",
+   "pass": true,
+   "missing": [],
+   "seconds": 0.0
+  },
+  {
+   "bundle": "trg-triage-2026-11-29",
+   "omega_seal": "OMEGA-000000866",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "verifier": "verify_trg_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "241/241 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.78
+  },
+  {
+   "bundle": "vwt-value-weight-2026-11-29",
+   "omega_seal": "OMEGA-000000836",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "verifier": "verify_vwt_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "413/413 checks passed"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 1.46
+  },
+  {
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "omega_seal": "OMEGA-000001031",
+   "merkle_root_matches_seal": true,
+   "manifest": "MANIFEST.json",
+   "files_hashed": 10,
+   "hash_mismatch": [],
+   "verifier": "verify_xlt_offline.py",
+   "verifier_ok": true,
+   "tail": [
+    "}"
+   ],
+   "pass": true,
+   "missing": [],
+   "seconds": 0.84
+  }
+ ]
+}

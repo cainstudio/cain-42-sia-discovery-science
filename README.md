@@ -7,11 +7,22 @@ SIA / DG7 / CTD / CSP / RSD: how a colony discovers real improvements (decision-
 
 **78 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
 
-```bash
-cd bundles/<bundle> && python3 -I verify_*_offline.py .
-```
 
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).
+
+
+## Audit it in under 60 seconds
+
+```bash
+git clone --depth 1 https://github.com/cainstudio/cain-42-sia-discovery-science && cd cain-42-sia-discovery-science
+pip install cryptography
+python3 verify_all.py            # quick: hash every file, check every Merkle root against its OMEGA seal,
+                                 # and re-run every verifier measured under 3 s, each in a clean temp copy
+python3 verify_all.py --full     # re-run every bundle verifier (slow ones take minutes; see VERIFY_TIMING.json)
+python3 verify_all.py ksr28      # one bundle, full
+```
+
+`verify_all.py` is ~200 lines of standard-library Python that you can read before running. It never modifies the repo: every verifier runs in a temporary copy. Our own run is in `REFERENCE_RESULTS.json`, so you can compare yours with ours. Failures are printed with their published explanation, not hidden.
 
 | Bundle | OMEGA seal | Sealed |
 |---|---|---|
