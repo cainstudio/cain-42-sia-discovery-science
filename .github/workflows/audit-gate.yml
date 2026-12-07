@@ -32,7 +32,24 @@ jobs:
 
       - name: Complete-profile evidence verification
         run: |
-          python -I verify_all.py --profile full --seed "ci-${GITHUB_SHA}" | tee audit.log
+          set -o pipefail
+          CAIN_VERIFY_TIMEOUT=600 python -I verify_all.py --profile full --seed "ci-${GITHUB_SHA}" | tee audit.log
+
+      - name: Assert no incomplete or unexplained result
+        run: |
+          python - <<'PY'
+          import json, sys
+          d = json.load(open("VERIFY_RESULTS.json"))
+          s = d["summary"]
+          unexplained = [r["bundle"] for r in d["results"]
+                         if r["status"] == "FAIL" and not r.get("known_issue")]
+          ref = d.get("reference_comparison", {})
+          print("counts", s)
+          print("unexplained", unexplained)
+          print("reference", ref.get("status"), "unreferenced", ref.get("unreferenced_count"))
+          if s.get("blocked") or s.get("partial") or unexplained or ref.get("status") != "PASS":
+              sys.exit(1)
+          PY
 
       - name: Upload verification log
         if: always()
